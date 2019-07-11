@@ -44,16 +44,23 @@ Landing Guidance needs to know a number of things in order to help you land on a
 
 * The full name of the body on which you want to land.
 * The latitude and longitude on that body of the place you want to land.
+* The radius of the target body.
 
-This is achieved
+The radius of the body is determined as you approach it and the means of finding it are discussed (TODO - link to radius determination). You provide Landing Guidance with the other pieces of information by creating and executing a VoiceAttack command. In Landing Guidance these are called Waypoint commands.
 
-`Set Text [targetBodyName] to 'Flyue Hypae LD-S e4-9 a 1 a'`\
-`Set decimal [targetLatitude] value to 25`\
-`Set decimal [targetLongitude] value to 65`\
-`Write [Blue] 'latitude {DEC:targetLatitude}, longitude {DEC:targetLongitude}' to log`\
-`Write [Blue] 'Waypoint is on body {TXT:targetBodyName}' to log`\
-`Say, 'Waypoint set'`
+1. In VoiceAttack, edit the profile that contains Landing Guidance.
+1. Create a new command by clicking the New Command button or by duplicating an existing Waypoint command.
+1. Give the command a suitable name, one that you can easily recognise. One suggestion is to include the name of the targe body in the command name.
+1. Create the following statements, substituting your target body name for the example given here.
 
+    `Set Text [targetBodyName] to 'Flyue Hypae LD-S e4-9 a 1 a'`\
+    `Set decimal [targetLatitude] value to 25`\
+    `Set decimal [targetLongitude] value to 65`\
+    `Write [Blue] 'latitude {DEC:targetLatitude}, longitude {DEC:targetLongitude}' to log`\
+    `Write [Blue] 'Waypoint is on body {TXT:targetBodyName}' to log`\
+    `Say, 'Waypoint set'`
+1. Save the command by clicking OK.
 
+ The name of the body is needed so that Landing Guidance can check that you are approaching the right planet/moon and the latitude and longitude define the landing zone. You need to put this information into a VoiceAttack command and execute that command
 
 
