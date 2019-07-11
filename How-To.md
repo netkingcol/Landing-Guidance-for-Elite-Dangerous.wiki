@@ -4,8 +4,8 @@ This section takes you through the steps to install, set up, and use the Landing
 
 The Landing Guidance package was written to run as a VoiceAttack profile using the EDDI plug-in. It requires the following versions of these components:
 
-* VoiceAttack - version 1.7.3 or later.
-* EDDI - version 3.4.1 or later.
+* VoiceAttack version 1.7.3 or later.
+* EDDI version 3.4.1 or later.
 
 If you don't already have these applications installed, you can acquire them through the links on the [[Software Download page|Download Required Software]]
 
@@ -36,5 +36,7 @@ If you don't already have these applications installed, you can acquire them thr
     `
  
 1. Close the EDDI application and restart VoiceAttack.
+
+### How to set up a waypoint command to specify where you want to land
 
 
