@@ -36,3 +36,5 @@ If you don't already have these applications installed, you can acquire them thr
     `
  
 1. Close the EDDI application and restart VoiceAttack.
+
+
