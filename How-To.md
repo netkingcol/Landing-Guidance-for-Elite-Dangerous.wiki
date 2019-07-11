@@ -11,7 +11,7 @@ If you don't already have these applications installed, you can acquire them thr
 
 ### Contents  
 [How to install the Landing Guidance package](#how-to-install-the-landing-guidance-package)\
-[How to set up a waypoint command to specify where you want to land](#how-to-set-up-a-waypoint-command)
+[How to set up a waypoint command](#how-to-set-up-a-waypoint-command)
 
 ### How to install the Landing Guidance package
 
@@ -38,5 +38,12 @@ If you don't already have these applications installed, you can acquire them thr
 1. Close the EDDI application and restart VoiceAttack.
 
 ### How to set up a waypoint command
+
+Landing Guidance needs to know a number of things in order to help you land on a planet or moon.
+
+* The full name of the body on which you want to land.
+* The latitude and longitude on that body of the place you want to land.
+
+
 
 
