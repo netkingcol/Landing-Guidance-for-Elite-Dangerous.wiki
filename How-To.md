@@ -76,3 +76,9 @@ With a waypoint command created and having travelled to the system that contains
     The radius of the target body is required to calculate the range and slope from your current position to the destination. The radius becomes available to Landing Guidance after you enter orbital cruise, that's why you don't start Landing Guidance while you are at a higher altitude. If you press the activation button before you are in orbital cruise, a warning is given and Landing Guidance is stopped.
 
     As you enter orbital cruise the name of the body you are orbiting becomes available. Landing Guidance will check that this is the same body as specified in the waypoint command. It warns you if you are orbiting the wrong body and Landing Guidance is stopped.
+
+1. If the target landing zone is defined, and the radius of the body is available, and you are orbiting the right body, then Landing Guidance starts to calculate and report the heading you need to fly to take you to the destination. It also tells you the range in kilometres and the slope below the horizontal to the destination.
+
+    Steer your ship onto the given heading. It can be helpful to fly 'side-on' to the body so pulling back on your joystick increases your heading, pushing it decreases your heading.
+
+    Listen to the reports of slope and range. As you approach the target location the slope will increase and the range will fall. This is where your judgement is required. While still several thousand kilometres from your destination you can fly quickly in the 'blue-zone' of orbital cruise, but as you come closer you need to throttle back and start to lower the nose.
