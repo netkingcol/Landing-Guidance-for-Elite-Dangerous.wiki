@@ -15,7 +15,8 @@ If you don't already have these applications installed, you can acquire them thr
 1. Open VoiceAttack and import the profile. You can embed the profile's commands into an existing profile (such as EDDI.vap) or keep them separate.
 1. Close VoiceAttack and open the EDDI application.
 1. Select the SpeechResponder tab and find the 'Near surface' event.
-1. Select 'Edit' and insert the following lines of script:
+1. Select 'Edit' and insert the following lines of script: 
 
-TODO insert 'Near surface' script here.
+    TODO insert 'Near surface' script here.
  
+1. Close the EDDI application and restart VoiceAttack.
