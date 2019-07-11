@@ -61,6 +61,6 @@ The radius of the body is determined as you approach it and the means of finding
     `Say, 'Waypoint set'`
 1. Save the command by clicking OK.
 
- The name of the body is needed so that Landing Guidance can check that you are approaching the right planet/moon and the latitude and longitude define the landing zone. You need to put this information into a VoiceAttack command and execute that command
+When you are ready to approach and land on the specified body, you execute this command, as discussed below.
 
 
