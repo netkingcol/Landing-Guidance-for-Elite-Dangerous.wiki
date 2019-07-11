@@ -50,8 +50,8 @@ Landing Guidance needs to know a number of things in order to help you land on a
 The radius of the body is determined as you approach it and the means of finding it are discussed (TODO - link to radius determination). You provide Landing Guidance with the other pieces of information by creating and executing a VoiceAttack command. In Landing Guidance these are called Waypoint commands.
 
 1. In VoiceAttack, edit the profile that contains Landing Guidance.
-1. Create a new command by clicking the New Command button or by duplicating an existing Waypoint command. A sample waypoint command is supplied as part of the Landing Guidance profile.
-1. Give the command a suitable name, one that you can easily recognise. One suggestion is to include the name of the targe body in the command name.
+1. Create a new command by clicking the New Command button or by duplicating an existing waypoint command. A sample waypoint command is supplied as part of the Landing Guidance profile.
+1. Give the command a suitable name, one that you can easily recognise. One suggestion is to include the name of the target body in the command name.
 1. Create the following statements, substituting your target body name for the example given here. Also put in your own target latitude and longitude values, which don't have to be integers; you can specify them to four decimal places if you wish, as seen in the HUD of your ship.
 
     `Set Text [targetBodyName] to 'Flyue Hypae LD-S e4-9 a 1 a'`\
