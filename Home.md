@@ -1,0 +1,8 @@
+# Landing Guidance
+## Introduction
+The Landing Guidance package comprises a VoiceAttack profile and an EDDI script which, together, help an Elite Dangerous commander to land at a given latitude and longitude on a specified planet or moon. Help is given as continual voice prompts informing the commander of the heading to fly to reach the destination. It also reports the slope below the horizontal and the range to the target location.
+
+This wiki is organised into three main sections.
+
+1. **How-to** is the section that explains how to install, set up, and use the Landing Guidance package.
+1. **Concepts** is the section that explains what the software is doing
