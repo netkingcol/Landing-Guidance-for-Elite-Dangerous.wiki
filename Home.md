@@ -4,6 +4,6 @@ The Landing Guidance package comprises a VoiceAttack profile and an EDDI script 
 
 This wiki is organised into three main sections.
 
-1. **How-to** is the section that explains how to install, set up, and use the Landing Guidance package.
+1. [[How to|How To]] is the section that explains how to install, set up, and use the Landing Guidance package.
 1. **Concepts** is the section that explains how the software behaves and how to get the best out of it.
 1. **Reference** is the section that gives details of the code, an overview of the mathematics used, and external links to other resources.
