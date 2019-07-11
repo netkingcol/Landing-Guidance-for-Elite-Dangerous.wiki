@@ -45,6 +45,15 @@ Landing Guidance needs to know a number of things in order to help you land on a
 * The full name of the body on which you want to land.
 * The latitude and longitude on that body of the place you want to land.
 
+This is achieved
+
+`Set Text [targetBodyName] to 'Flyue Hypae LD-S e4-9 a 1 a'`
+`Set decimal [targetLatitude] value to 25`
+`Set decimal [targetLongitude] value to 65`
+`Write [Blue] 'latitude {DEC:targetLatitude}, longitude {DEC:targetLongitude}' to log`
+`Write [Blue] 'Waypoint is on body {TXT:targetBodyName}' to log`
+`Say, 'Waypoint set'`
+
 
 
 
