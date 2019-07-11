@@ -66,4 +66,7 @@ You can create as many waypoint commands as you like in advance of using them. A
 
 ### Using Landing Guidance
 
-With a waypoint command created, you are ready to be guided to the location it defines.
+With a waypoint command created and having travelled to the system that contains the target body, you are ready to be guided to the location it defines. As delivered, Landing Guidance is initiated by pressing * on the numeric keypad (note you can change this by editing the 'Landing Guidance' command if it conflicts with an existing binding or if you don't have a numeric keypad). The following steps refer to this as the 'activation button'.
+
+1. Execute the waypoint command that specifies the landing zone. You can do this at any time, even while at some distance from the target body. 
+1. Approach the target body until you enter orbital cruise. At this time you can press the activation button to start Landing Guidance. Note, if you press the activation button when no target is defined (you didn't execute step 1.) a warning is issued and Landing Guidance is stopped.
