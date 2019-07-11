@@ -69,4 +69,10 @@ You can create as many waypoint commands as you like in advance of using them. A
 With a waypoint command created and having travelled to the system that contains the target body, you are ready to be guided to the location it defines. As delivered, Landing Guidance is initiated by pressing * on the numeric keypad (note you can change this by editing the 'Landing Guidance' command if it conflicts with an existing binding or if you don't have a numeric keypad). The following steps refer to this as the 'activation button'.
 
 1. Execute the waypoint command that specifies the landing zone. You can do this at any time, even while at some distance from the target body. 
-1. Approach the target body until you enter orbital cruise. At this time you can press the activation button to start Landing Guidance. Note, if you press the activation button when no target is defined (you didn't execute step 1.) a warning is issued and Landing Guidance is stopped.
+1. Approach the target body until you enter orbital cruise. At this time you can press the activation button to start Landing Guidance. 
+
+    If you press the activation button when no target is defined (you didn't execute step 1.) a warning is issued and Landing Guidance is stopped. You need to execute step 1. to tell Landing Guidance where you want to land, and then start Landing Guidance again.
+
+    The radius of the target body is required to calculate the range and slope from your current position to the destination. The radius becomes available to Landing Guidance after you enter orbital cruise, that's why you don't start Landing Guidance while you are at a higher altitude. If you press the activation button before you are in orbital cruise, a warning is given and Landing Guidance is stopped.
+
+    As you enter orbital cruise the name of the body you are orbiting becomes available. Landing Guidance will check that this is the same body as specified in the waypoint command. It warns you if you are orbiting the wrong body and Landing Guidance is stopped.
