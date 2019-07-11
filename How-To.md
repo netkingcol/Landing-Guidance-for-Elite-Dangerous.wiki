@@ -22,7 +22,8 @@ If you don't already have these applications installed, you can acquire them thr
 1. Select 'Edit' and insert the following lines of script: 
 
     >  
-    >    {SetState("body_radius", 0.0)}\
+    >    {SetState("body_radius", 0.0)}
+    >
     >            {if event.approaching_surface:}
     >
     >            {_ Fetch from context}
