@@ -10,6 +10,7 @@ The Landing Guidance package was written to run as a VoiceAttack profile using t
 If you don't already have these applications installed, you can acquire them through the links on the [[Software Download page|Download Required Software]]
 
 ##### Table of Contents  
+<project URL#<header name>
 [How to install the Landing Guidance package](How to install the Landing Guidance package)  
 [How to set up a waypoint command to specify where you want to land][### How to set up a waypoint command to specify where you want to land]
 
