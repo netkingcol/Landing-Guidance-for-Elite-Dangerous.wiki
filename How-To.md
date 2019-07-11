@@ -13,7 +13,7 @@ If you don't already have these applications installed, you can acquire them thr
 
 1. Download the Landing Guidance VoiceAttack profile to your computer. TODO place link to Releases here.
 1. Open VoiceAttack and import the profile. You can embed the profile's commands into an existing profile (such as EDDI.vap) or keep them separate.
-1. Close VoiceAttack and open the EDDI desktop.
+1. Close VoiceAttack and open the EDDI application.
 1. Select the SpeechResponder tab and find the 'Near surface' event.
 1. Select 'Edit' and insert the following lines of script:
 
