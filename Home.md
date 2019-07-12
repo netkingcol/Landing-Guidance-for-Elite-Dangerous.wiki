@@ -10,4 +10,4 @@ This wiki is organised into three main sections.
 
 ## Credits
 
-Many thanks to those who made suggestions to improve this product, in particular MarkAusten and Hoodathunk.
+Many thanks to those who made suggestions to improve this product and for their sample code, in particular MarkAusten and Hoodathunk.
