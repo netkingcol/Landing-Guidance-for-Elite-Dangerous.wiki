@@ -19,7 +19,7 @@ If you don't already have these applications installed, you can acquire them thr
 1. Download the Landing Guidance VoiceAttack profile to your computer. TODO place link to Releases here.
 1. Open VoiceAttack and decide where you want to put the commands contained in the profile. You can import them into an existing profile (such as EDDI.vap) or you can keep them separate. 
 
-    In the first case you edit the target profile and use the 'Import commands' option, specifying the Landing Guidance in the open file dialogue that pops up. 
+    In the first case you edit the target profile and use the 'Import commands' option, specifying the Landing Guidance profile in the open file dialogue that pops up. 
 
     To keep Landing Guidance as a separate profile you use the 'Import profile' option on the main screen of VoiceAttack, again specifying the Landing Guidance profile in the open file dialogue. 
 
