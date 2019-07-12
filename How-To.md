@@ -55,12 +55,15 @@ The radius of the body is determined as you approach it and the means of finding
 1. Give the command a suitable name, one that you can easily recognise. One suggestion is to include the name of the target body in the command name.
 1. Create the following statements, substituting your target body name for the example given here. Also put in your own target latitude and longitude values, which don't have to be integers; you can specify them to four decimal places if you wish, as seen in the HUD of your ship.
 
-    `Set Text [targetBodyName] to 'Flyue Hypae LD-S e4-9 a 1 a'`\
+```
+    Set Text [targetBodyName] to 'Flyue Hypae LD-S e4-9 a 1 a'
     `Set decimal [targetLatitude] value to 25`\
     `Set decimal [targetLongitude] value to 65`\
     `Write [Blue] 'latitude {DEC:targetLatitude}, longitude {DEC:targetLongitude}' to log`\
     `Write [Blue] 'Waypoint is on body {TXT:targetBodyName}' to log`\
     `Say, 'Waypoint set'`
+```
+
 1. Save the command by clicking OK.
 
 You can create as many waypoint commands as you like in advance of using them. A typical scenario might be you are joining an expedition and the places where you will meet other commanders have been scouted and published. You can set up all of these places in waypoint commands and use them when the time comes to land.
