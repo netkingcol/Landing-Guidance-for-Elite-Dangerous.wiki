@@ -17,7 +17,14 @@ If you don't already have these applications installed, you can acquire them thr
 ### How to install the Landing Guidance package
 
 1. Download the Landing Guidance VoiceAttack profile to your computer. TODO place link to Releases here.
-1. Open VoiceAttack and import the profile. You can embed the profile's commands into an existing profile (such as EDDI.vap) or keep them separate.
+1. Open VoiceAttack and decide where you want to put the commands contained in the profile. You can import them into an existing profile (such as EDDI.vap) or you can keep them separate. 
+
+    In the first case you edit the target profile and use the 'Import commands' option, specifying the Landing Guidance in the open file dialogue that pops up. 
+
+    To keep Landing Guidance as a separate profile you use the 'Import profile' option on the main screen of VoiceAttack, again specifying the Landing Guidance profile in the open file dialogue. 
+
+    If you have stored Landing Guidance in its own profile and you want to make its commands available while running a different profile (e.g. EDDI.vap), you can use the 'Include commands from other profiles' option, which can be found on the 'Options and overrides for this profile' window when editing your main profile, .
+
 1. Close VoiceAttack and open the EDDI application.
 1. Select the SpeechResponder tab and find the 'Near surface' event.
 1. Select 'Edit' and insert the following lines of script: 
