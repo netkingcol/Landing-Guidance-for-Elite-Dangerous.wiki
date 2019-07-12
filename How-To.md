@@ -64,7 +64,7 @@ The radius of the body is determined as you approach it and the means of finding
 ```
 1. Save the command by clicking OK.
 
-You can create as many waypoint commands as you like in advance of using them. A typical scenario might be you are joining an expedition and the places where you will meet other commanders have been scouted and published. You can set up all of these places in waypoint commands and use them when the time comes to land.
+You can create as many waypoint commands as you like in advance of using them. A typical scenario might be you are joining an expedition and the places where you will meet other commanders have been scouted and published. You can set up all of these places in waypoint commands and use each one in turn when the time comes to land. By saving locations in waypoint commands you can return to a given place as many times as you like; just execute the waypoint command as you approach the target body.
 
 ### How to use Landing Guidance
 
