@@ -14,6 +14,7 @@ If you don't already have these applications installed, you can acquire them thr
 [How to set up a waypoint command](#how-to-set-up-a-waypoint-command)\
 [How to use Landing Guidance](#how-to-use-landing-guidance)
 [How to stop Landing Guidance](#how-to-stop-landing-guidance)
+[How to review the landing target](#how-to-review-the-landing-target)
 
 ### How to install the Landing Guidance package
 
@@ -103,3 +104,7 @@ With a waypoint command created and having travelled to the system that contains
 If at any time you want stop the landing guidance profile you can say 'Stop Guidance'. 
 
 Landing Guidance will be stopped automatically when you fly within 500 metres of your target location. At this time the waypoint details are cleared.
+
+### How to review the landing target
+
+If you aren't sure which waypoint, if any, you have set up, you can have VoiceAttack write the details to the log by saying 'Show Target'.
