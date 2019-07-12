@@ -17,7 +17,7 @@ If you don't already have these applications installed, you can acquire them thr
 
 ### How to install the Landing Guidance package
 
-1. Download the Landing Guidance VoiceAttack profile to your computer. TODO place link to Releases here.
+1. Download the Landing Guidance VoiceAttack profile to your computer [from the Releases page](https://github.com/netkingcol/Landing-Guidance-for-Elite-Dangerous/releases/tag/v1.4.0).
 1. Open VoiceAttack and decide where you want to put the commands contained in the profile. You can import them into an existing profile (such as EDDI.vap) or you can keep them separate. 
 
     In the first case you edit the target profile and use the 'Import commands' option, specifying the Landing Guidance profile in the open file dialogue that pops up. 
