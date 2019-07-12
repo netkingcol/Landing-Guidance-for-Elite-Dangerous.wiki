@@ -64,20 +64,22 @@ The radius of the body is determined as you approach it and the means of finding
 
 You can create as many waypoint commands as you like in advance of using them. A typical scenario might be you are joining an expedition and the places where you will meet other commanders have been scouted and published. You can set up all of these places in waypoint commands and use them when the time comes to land.
 
-### Using Landing Guidance
+### How to use Landing Guidance
 
-With a waypoint command created and having travelled to the system that contains the target body, you are ready to be guided to the location it defines. As delivered, Landing Guidance is initiated by pressing * on the numeric keypad (note you can change this by editing the 'Landing Guidance' command if it conflicts with an existing binding or if you don't have a numeric keypad). The following steps refer to this as the 'activation button'.
+With a waypoint command created and having travelled to the system that contains the target body, you are ready to be guided to the location it defines. As delivered, Landing Guidance is initiated by pressing * on the numeric keypad (note you can change this by editing the 'Landing Guidance' command if it conflicts with an existing binding or if you don't have a numeric keypad). The following steps refer to this as the 'activation key'.
 
 1. Execute the waypoint command that specifies the landing zone. You can do this at any time, even while at some distance from the target body. 
-1. Approach the target body until you enter orbital cruise. At this time you can press the activation button to start Landing Guidance. 
+1. Approach the target body until you enter orbital cruise. At this time you can start Landing Guidance by saying the phrase 'Landing Guidance' or by pressing the activation key. 
 
-    If you press the activation button when no target is defined (you didn't execute step 1.) a warning is issued and Landing Guidance is stopped. You need to execute step 1. to tell Landing Guidance where you want to land, and then start Landing Guidance again.
+    If you try to start Landing Guidance when no target is defined (you didn't execute step 1.) a warning is issued and Landing Guidance is stopped. You need to execute step 1. to tell Landing Guidance where you want to land, and then start Landing Guidance again.
 
-    The radius of the target body is required to calculate the range and slope from your current position to the destination. The radius becomes available to Landing Guidance after you enter orbital cruise, that's why you don't start Landing Guidance while you are at a higher altitude. If you press the activation button before you are in orbital cruise, a warning is given and Landing Guidance is stopped.
+    Landing Guidance will validate the latitude and longitude that you have specified. Latitude must be in the range [-90..90] and longitude must be in the range [-180..180]. If these conditions are not met then warning messages are issued and Landing Guidance is stopped.
 
-    As you enter orbital cruise the name of the body you are orbiting becomes available. Landing Guidance will check that this is the same body as specified in the waypoint command. It warns you if you are orbiting the wrong body and Landing Guidance is stopped.
+    The radius of the target body is required to calculate the range and slope from your current position to the destination. The radius becomes available to Landing Guidance after you enter orbital cruise, that's why you don't start Landing Guidance while you are at a higher altitude. If you try to start Landing Guidance before you are in orbital cruise, a warning is given and Landing Guidance is stopped.
 
-1. If the target landing zone is defined, and the radius of the body is available, and you are orbiting the right body, then Landing Guidance starts to calculate and report the heading you need to fly to take you to the destination. It also tells you the range in kilometres and the slope below the horizontal to the destination.
+    As you enter orbital cruise the name of the body you are orbiting becomes available. When you start Landing Guidance it will check that this is the same body as specified in the waypoint command. It warns you if you are orbiting the wrong body and Landing Guidance is stopped.
+
+1. If a valid waypoint is defined, and the radius of the body is available, and you are orbiting the right body, then Landing Guidance starts to calculate and report the heading you need to fly to take you to the destination. It also tells you the range in kilometres and the slope below the horizontal to the destination.
 
     Steer your ship onto the given heading. It can be helpful to fly 'side-on' to the body so pulling back on your joystick increases your heading, pushing it decreases your heading.
 
