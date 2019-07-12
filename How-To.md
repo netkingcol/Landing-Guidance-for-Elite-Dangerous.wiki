@@ -28,10 +28,10 @@ If you don't already have these applications installed, you can acquire them thr
 
 1. Close VoiceAttack and open the EDDI application.
 1. Select the SpeechResponder tab and find the 'Near surface' event.
-1. Select 'Edit' and insert the following lines of script, suggested by MarkAusten: 
+1. Select 'Edit' and insert the following lines of script: 
 
     ```
-
+    
     {SetState("body_radius", 0.0)}
 
         {if event.approaching_surface:}
@@ -45,7 +45,8 @@ If you don't already have these applications installed, you can acquire them thr
     }
 
     ```    
- 
+    (Thanks to MarkAusten for this)
+
 1. Close the EDDI application and restart VoiceAttack.
 
 ### How to set up a waypoint command
