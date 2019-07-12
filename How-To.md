@@ -12,7 +12,7 @@ If you don't already have these applications installed, you can acquire them thr
 ### Contents  
 [How to install the Landing Guidance package](#how-to-install-the-landing-guidance-package)\
 [How to set up a waypoint command](#how-to-set-up-a-waypoint-command)\
-[Using Landing Guidance](#using-landing-guidance)
+[How to use Landing Guidance](#how-to-use-landing-guidance)
 
 ### How to install the Landing Guidance package
 
@@ -85,4 +85,4 @@ With a waypoint command created and having travelled to the system that contains
 
     Listen to the reports of slope and range. As you approach the target location the slope will increase and the range will fall. This is where your judgement is required. While still several thousand kilometres from your destination you can fly quickly in the 'blue-zone' of orbital cruise, but as you come closer you need to throttle back and start to lower the nose.
 
-    You need to be aware of and control your altitude so you don't drop into the glide too soon. It's also a factor that it takes several seconds to tell you the range, so be aware that you are closer to the destination than the distance reported. With care and practice you will soon be landing within a few kilometres of where you want to be.
+    You need to be aware of and control your altitude so you don't drop into the glide too soon. It's also a factor that it takes several seconds to tell you the range, so be aware that you are closer to the destination than the distance reported because you're moving. With care and practice you will soon be landing within a few kilometres of where you want to be.
