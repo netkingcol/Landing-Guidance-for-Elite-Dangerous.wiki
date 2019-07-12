@@ -22,20 +22,21 @@ If you don't already have these applications installed, you can acquire them thr
 1. Select the SpeechResponder tab and find the 'Near surface' event.
 1. Select 'Edit' and insert the following lines of script: 
 
-    >  
-    >    {SetState("body_radius", 0.0)}
-    >
-    >        {if event.approaching_surface:}
-    >
-    >            {_ Fetch from context}
-    >            {set reportbody to BodyDetails(event.bodyname, event.systemname)}
-    >
-    >        {if reportbody.name && reportbody.name != "":
-    >            {SetState("body_radius", reportbody.radius)}
-    >        }
-    >    }
-    >
-    
+    ```
+
+    {SetState("body_radius", 0.0)}
+
+        {if event.approaching_surface:}
+
+            {_ Fetch from context}
+            {set reportbody to BodyDetails(event.bodyname, event.systemname)}
+
+        {if reportbody.name && reportbody.name != "":
+            {SetState("body_radius", reportbody.radius)}
+        }
+    }
+
+    ```    
  
 1. Close the EDDI application and restart VoiceAttack.
 
