@@ -4,6 +4,4 @@ Landing Guidance uses VoiceAttack and EDDI. You can acquire these applications a
 
 * [EDDI downloads](https://github.com/EDCD/EDDI/releases)
 
-When these components are installed, you will need to download the Landing Guidance VoiceAttack profile.
-
-* TODO link here to the releases page
+When these components are installed, you can follow the installation instructions on the [How to](#how-to) page
