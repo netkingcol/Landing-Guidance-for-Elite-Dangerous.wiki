@@ -13,6 +13,7 @@ If you don't already have these applications installed, you can acquire them thr
 [How to install the Landing Guidance package](#how-to-install-the-landing-guidance-package)\
 [How to set up a waypoint command](#how-to-set-up-a-waypoint-command)\
 [How to use Landing Guidance](#how-to-use-landing-guidance)
+[How to stop Landing Guidance](#how-to-stop-landing-guidance)
 
 ### How to install the Landing Guidance package
 
