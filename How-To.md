@@ -28,7 +28,7 @@ If you don't already have these applications installed, you can acquire them thr
 
 1. Close VoiceAttack and open the EDDI application.
 1. Select the SpeechResponder tab and find the 'Near surface' event.
-1. Select 'Edit' and insert the following lines of script: 
+1. Select 'Edit' and insert the following lines of script, suggested by MarkAusten: 
 
     ```
 
