@@ -15,9 +15,7 @@ The journal file is available for third-party applications to read and use.
 
 ### EDDI reads the journal file
 
-The EDDI application is one such third-party application. EDDI is designed to run as a VoiceAttack plug-in. As such, it shares with VoiceAttack much of the information it extracts from the journal. This in in the form of variables that VoiceAttack can acquire and use in its commands. The information that EDDI provides to VoiceAttack can be found here:
-
-[EDDI-VoiceAttack Integration](https://github.com/EDCD/EDDI/wiki/VoiceAttack-Integration)
+The EDDI application is one such third-party application. EDDI is designed to run as a VoiceAttack plug-in. As such, it shares with VoiceAttack much of the information it extracts from the journal. This in in the form of variables that VoiceAttack can acquire and use in its commands. The information that EDDI provides to VoiceAttack can be found here: [EDDI-VoiceAttack Integration](https://github.com/EDCD/EDDI/wiki/VoiceAttack-Integration)
 
 On that page you will see among the Status variables the following entries:
 ```
