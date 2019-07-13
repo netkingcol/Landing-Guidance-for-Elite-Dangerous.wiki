@@ -1,4 +1,4 @@
-In this section some of the underlying behaviour of Elite Dangerous, VoiceAttak, and EDDI are described. It is not intended to give detailed information on the inner workings of these components (who, after all knows what they are?), rather just enough information is provided for you to appreciate what is happening during a Landing Guidance sequence. This in turn offers an explanation of why the timing of your actions is linked to the interactions between these three software components.
+In this section some of the underlying behaviour of Elite Dangerous, VoiceAttak, and EDDI are described. It is not intended to give detailed information on the inner workings of these components (who, after all, knows what they are?), rather just enough information is provided for you to appreciate what is happening during a Landing Guidance sequence. This in turn offers an explanation of why the timing of your actions is linked to the interactions between these three software components.
 
 
 
