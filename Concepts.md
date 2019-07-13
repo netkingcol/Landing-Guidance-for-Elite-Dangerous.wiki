@@ -30,13 +30,13 @@ These values represent the ship's current position and are key to the calculatio
 There are two more ways that EDDI can make data available to VoiceAttack:
 
 * Through use of the SetState() function. This feature is used in Landing Guidance to acquire the radius of the planet or moon where the user wants to land.
-* As variables that become set when EDDI triggers [events](#eddi-can-trigger-events) that VoiceAttack can handle.
+* As variables that become set when EDDI triggers [events](#eddi-triggers-events) that VoiceAttack can handle.
 
 ### VoiceAttack can use journal data in its commands
 
 The variables that EDDI makes available to VoiceAttack can be used in VoiceAttack commands just like any other variable.
 
-### EDDI can trigger events
+### EDDI triggers events
 
 Many of the events that EDDI finds in the Elite Dangerous journal are of interest to VoiceAttack users, so the designers of EDDI provided a way to trigger events in VoiceAttack, passing information about the event in the form of variables. Through timely notification of events by EDDI, VoiceAttack developers can add richness and depth to the experience of playing Elite Dangerous.
 
