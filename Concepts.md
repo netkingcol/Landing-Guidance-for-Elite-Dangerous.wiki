@@ -53,8 +53,12 @@ As explained in the [[How to set up a waypoint command|How to#how-to-set-up-a-wa
 
 You can execute a waypoint command at any time, though it makes most sense to execute it when you are in the system that contains the body where you want to land and landing is the next thing you want to do. It's important to execute the waypoint command before you enter orbital cruise around the target body. The reasons for this are explained below.
 
-Once the landing point is defined, you fly towards the target body. When you're still some distance away, the current position, in terms of latitude, longitude, and altitude, are not available. Only when they start to be displayed in the HUD can EDDI detect them and pass them to VoiceAttack as the variables listed above. For that reason, you can't start Landing Guidance until those values are available. Note, that although these numbers are available just before you enter orbital cruise, there are other reasons why you can't start Landing Guidance until you _are_ in orbital cruise.
+Once the landing point is defined, you fly towards the target body. When you're still some distance away, the current position, in terms of latitude, longitude, and altitude, are not available. Only when they start to be displayed in the HUD can EDDI detect them and pass them to VoiceAttack as the variables listed above. 
 
-Landing Guidance wants to check that you are orbiting the body that's specified in the waypoint command. This is available only when the 'Near surface' event is raised.
+For that reason, you can't start Landing Guidance until those values are available. Note, that although these numbers are available just before you enter orbital cruise, there are other reasons why you can't start Landing Guidance until you _are_ in orbital cruise.
+
+Landing Guidance wants to check that you are orbiting the body that's specified in the waypoint command. This is available only when the 'Near surface' event is raised, and that is triggered when you enter orbital cruise.
 
 Also, the radius of the target body, which is essential for calculating range and slope, is only available when the 'Near surface' script in EDDI is executed (see [[How to install the Landing Guidance package|How to#how-to-install-the-landing-guidance-package]] for further details).
+
+Once you start Landing Guidance, EDDI continually updates the current position of the ship, and this allows VoiceAttack to calculate heading, range, and slope, and talk you down to the target location.
