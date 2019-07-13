@@ -2,7 +2,7 @@ This section provides detailed reference information on various aspects of the L
 
 ### Contents
 
-[Calculate the bearing between two positions](#calculate-the-bearing-between-two-positions)\
+[Calculate the bearing between two positions](#calculate-the-bearing-between-two-positions)
 
 
 ### Calculate the bearing between two positions
