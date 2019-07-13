@@ -7,7 +7,7 @@ The Landing Guidance package was written to run as a VoiceAttack profile using t
 * VoiceAttack version 1.7.3 or later.
 * EDDI version 3.4.1 or later.
 
-If you don't already have these applications installed, you can acquire them through the links on the [[Software Download page|Download Required Software]]
+If you don't already have these applications installed, you can acquire them through the links on the [[Software Download page|Software Download]]
 
 ### Contents  
 [How to install the Landing Guidance package](#how-to-install-the-landing-guidance-package)\
