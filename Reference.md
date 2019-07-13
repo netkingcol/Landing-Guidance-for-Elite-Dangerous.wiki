@@ -3,7 +3,7 @@ TODO
 * Make a TODO list
 
 
-### Calculate the bearing between two positions
+#### Calculate the bearing between two positions
 
 The formula for computing the bearing between two sets of latitude/longitude co-ordinates is:
 
@@ -11,9 +11,11 @@ The formula for computing the bearing between two sets of latitude/longitude co-
     θ = atan2( sin Δλ ⋅ cos φ2 , cos φ1 ⋅ sin φ2 − sin φ1 ⋅ cos φ2 ⋅ cos Δλ )
 ```
 
-where	φ1,λ1 is the start point, φ2,λ2 the end point (Δλ is the difference in longitude)
+where (φ1,λ1) is the start point, (φ2,λ2) the end point, and Δλ is the difference in longitude.
 
+In the context of Landing Guidance, the start point is the current position of the ship as it flies in orbital cruise, and the end point is the target landing location on the planetary surface.
 
+##### External reference
 
+For further reading, this web page is useful: [Calculate distance and bearing between lat/lon points](https://www.movable-type.co.uk/scripts/latlong.html)
 
-(https://www.movable-type.co.uk/scripts/latlong.html)
