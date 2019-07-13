@@ -44,4 +44,4 @@ A list of the events that EDDI triggers, and information about the values availa
 
 [Events triggered by EDDI](https://github.com/EDCD/EDDI/wiki/Events)
 
-Of interest to Landing Guidance is the [Near surface event](https://github.com/EDCD/EDDI/wiki/Near-surface-event) which is triggered when your ship enters the gravity well of a body - which is the point at which you enter orbital cruise. At this time, the name of the body is available to VoiceAttack. Furthermore, by use of the SetState function in EDDI, the radius of the body becomes available to Landing Guidance.
+Of interest to Landing Guidance is the [Near surface event](https://github.com/EDCD/EDDI/wiki/Near-surface-event) which is triggered when your ship enters the gravity well of a body - which is the point at which you enter orbital cruise. At this time, the name of the body is available to VoiceAttack. Furthermore, as part of the near surface event handling that EDDI performs, and by use of the SetState function, the radius of the body becomes available to Landing Guidance.
