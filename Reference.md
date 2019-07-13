@@ -49,4 +49,4 @@ The slope to the destination, as reported to the pilot in Landing Guidance, is n
     slope = atan(altitude/range)
 ```
 
-This calculation may seem crude and inaccurate, and it's fair to say that is relatively meaningless while the target location is 'over the horizon'. It becomes more useful as the ship approaches its destination and the assumption of a flat planet can be allowed.
+This calculation may seem crude and inaccurate, and it's fair to say that it is relatively meaningless while the target location is 'over the horizon'. It becomes more useful as the ship approaches its destination and the assumption of a flat planet can be allowed.
