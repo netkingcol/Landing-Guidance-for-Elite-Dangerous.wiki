@@ -15,7 +15,14 @@ The journal file is available for third-party applications to read and use.
 
 ### EDDI reads the journal file
 
+The EDDI application is one such third-party application which is designed to run as a plug-in to the VoiceAttack application. Information that EDDI provides to VoiceAttack can be found here:
+
+[EDDI-VoiceAttack Integration](https://github.com/EDCD/EDDI/wiki/VoiceAttack-Integration)
+
 
 
 https://github.com/EDCD/EDDI/wiki/Events
-https://github.com/EDCD/EDDI/wiki/VoiceAttack-Integration
+
+{DEC:Status latitude} a decimal value indicating the ship's current latitude (if near a surface)
+{DEC:Status longitude} a decimal value indicating the ship's current longitude (if near a surface)
+{DEC:Status altitude} a decimal value indicating the ship's current altitude (if in flight near a surface)
