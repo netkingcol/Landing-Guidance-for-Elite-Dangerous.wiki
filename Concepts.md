@@ -19,10 +19,14 @@ The EDDI application is one such third-party application. EDDI is designed to ru
 
 [EDDI-VoiceAttack Integration](https://github.com/EDCD/EDDI/wiki/VoiceAttack-Integration)
 
-On that page, notice among the Status variables the following entries:
+On that page you will see among the Status variables the following entries:
 ```
 {DEC:Status latitude} a decimal value indicating the ship's current latitude (if near a surface)
 {DEC:Status longitude} a decimal value indicating the ship's current longitude (if near a surface)
 {DEC:Status altitude} a decimal value indicating the ship's current altitude (if in flight near a surface)
 ```
 These values represent the ship's current position and are key to the calculation of bearing, range, and slope to the target destination.
+
+
+
+### VoiceAttack uses journal data in its commands
