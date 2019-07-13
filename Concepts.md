@@ -46,4 +46,4 @@ Of interest to Landing Guidance is the [Near surface event](https://github.com/E
 
 ### What this means for Landing Guidance
 
-As explained in the How to section, you define [How to set up a waypoint command](#how-to-set-up-a-waypoint-command)
+As explained in the [[How to set up a waypoint command|How to#how-to-set-up-a-waypoint-command]] topic of the How to section, you define where you want to land on a body
