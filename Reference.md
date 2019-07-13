@@ -4,6 +4,7 @@ This section provides detailed reference information on various aspects of the L
 
 [Calculate the bearing between two positions](#calculate-the-bearing-between-two-positions)\
 [Calculate the distance between two positions](#calculate-the-distance-between-two-positions)
+[Calculate the slope to the destination](#calculate-the-slope-to-the-destination)
 
 ### Calculate the bearing between two positions
 
@@ -40,4 +41,12 @@ In the context of Landing Guidance, the start point is the current position of t
 
 For further reading, this web page is useful: [Calculate distance and bearing between lat/lon points](https://www.movable-type.co.uk/scripts/latlong.html)
 
+### Calculate the slope to the destination
 
+The slope to the destination, as reported to the pilot in Landing Guidance, is no more than the angle below the horizontal to the target location. This calculation ignores the curvature of the body and is found from:
+
+```
+    slope = atan(altitude/range)
+```
+
+This calculation may seem crude and inaccurate, and it's fair to say that is relatively meaningless while the target location is 'over the horizon'. It becomes more useful as the ship approaches its destination and the assumption of a flat planet can be allowed.
