@@ -46,4 +46,8 @@ Of interest to Landing Guidance is the [Near surface event](https://github.com/E
 
 ### What this means for Landing Guidance
 
-As explained in the [[How to set up a waypoint command|How to#how-to-set-up-a-waypoint-command]] topic of the How to section, you define where you want to land on a body
+As explained in the [[How to set up a waypoint command|How to#how-to-set-up-a-waypoint-command]] topic of the [[How to|#How to]] section, you define where you want to land on a body by creating and executing a VoiceAttack command that specifies:
+
+* The full name of the body.
+* The latitude and longitude on that body where you want to land.
+
