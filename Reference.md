@@ -1,4 +1,4 @@
-TODO
+This section provides detailed reference information on various aspects of the Landing Guidance package.
 
 ### Contents
 [Calculate the bearing between two positions](#calculate-the-bearing between two positions)
