@@ -27,6 +27,14 @@ On that page you will see among the Status variables the following entries:
 ```
 These values represent the ship's current position and are key to the calculation of bearing, range, and slope to the target destination.
 
+There are two more ways that EDDI can make data available to VoiceAttack:
 
+* Through use of the SetState() function. This feature is used in Landing Guidance to acquire the radius of the planet or moon where the user wants to land.
+* As variables that become set when EDDI triggers [[events|events]] that VoiceAttack can handle.
 
-### VoiceAttack uses journal data in its commands
+### VoiceAttack can use journal data in its commands
+
+The variables that EDDI makes available to VoiceAttack can be used in VoiceAttack commands just like any other variable.
+
+### EDDI can trigger events
+
