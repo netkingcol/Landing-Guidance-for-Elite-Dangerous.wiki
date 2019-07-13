@@ -15,14 +15,14 @@ The journal file is available for third-party applications to read and use.
 
 ### EDDI reads the journal file
 
-The EDDI application is one such third-party application which is designed to run as a plug-in to the VoiceAttack application. Information that EDDI provides to VoiceAttack can be found here:
+The EDDI application is one such third-party application. EDDI is designed to run as a VoiceAttack plug-in. As such, it shares with VoiceAttack much of the information it extracts from the journal. This in in the form of variables that VoiceAttack can acquire and use in its commands. The information that EDDI provides to VoiceAttack can be found here:
 
 [EDDI-VoiceAttack Integration](https://github.com/EDCD/EDDI/wiki/VoiceAttack-Integration)
 
-
-
-https://github.com/EDCD/EDDI/wiki/Events
-
+On that page, notice among the Status variables the following entries:
+```
 {DEC:Status latitude} a decimal value indicating the ship's current latitude (if near a surface)
 {DEC:Status longitude} a decimal value indicating the ship's current longitude (if near a surface)
 {DEC:Status altitude} a decimal value indicating the ship's current altitude (if in flight near a surface)
+```
+These values represent the ship's current position and are key to the calculation of bearing, range, and slope to the target destination.
