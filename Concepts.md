@@ -38,7 +38,7 @@ The variables that EDDI makes available to VoiceAttack can be used in VoiceAttac
 
 ### EDDI can trigger events
 
-Many of the events that EDDI finds in the Elite Dangerous journal are of interest to VoiceAttack users, so the designers of EDDI provided a way to trigger events in VoiceAttack, passing information about the event in the form of variables.
+Many of the events that EDDI finds in the Elite Dangerous journal are of interest to VoiceAttack users, so the designers of EDDI provided a way to trigger events in VoiceAttack, passing information about the event in the form of variables. Through timely notification of events by EDDI, VoiceAttack developers can add richness and depth to the experience of playing Elite Dangerous.
 
 A list of the events that EDDI triggers, and information about the values available to VoiceAttack, can be found here:
 
