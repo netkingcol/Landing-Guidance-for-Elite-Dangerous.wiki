@@ -25,7 +25,7 @@ For further reading, this web page is useful: [Calculate distance and bearing be
 
 ### Calculate the distance between two positions
 
-The formula for computing the distance, as the crow flies, between two sets of latitude/longitude co-ordinates is given by the haversine formula:
+The distance, as the crow flies, between two sets of latitude/longitude co-ordinates is given by the haversine formula:
 
 ```
     a = sin²(Δφ/2) + cos φ1 ⋅ cos φ2 ⋅ sin²(Δλ/2)
