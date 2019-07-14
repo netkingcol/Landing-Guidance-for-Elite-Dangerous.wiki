@@ -7,7 +7,7 @@ This [video](https://www.youtube.com/watch?v=f_8fS0I9JpE&feature=youtu.be) demon
 This wiki is organised into three main sections.
 
 1. [[How to|How To]] explains how to install, set up, and use the Landing Guidance package.
-1. [[Concepts|Concepts]] explains how the different software components interact with each other, and explains why the parts of the Landing Guidance have to performed in a particular order.
+1. [[Concepts|Concepts]] explains how the different software components interact with each other, and explains why the parts of the Landing Guidance have to be performed in a particular order.
 1. [[Reference|Reference]] gives details of the code, an overview of the mathematics used, and external links to other resources.
 
 ## Credits
