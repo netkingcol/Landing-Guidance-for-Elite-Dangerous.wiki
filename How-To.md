@@ -138,3 +138,10 @@ Landing Guidance will be stopped automatically when you fly within 500 metres of
 ### How to review the landing target
 
 If you aren't sure which waypoint, if any, you have set up, you can have VoiceAttack write the details to the log by saying 'Show Target'.
+
+### How to change the Landing Guidance reporting interval
+
+By default, the Landing Guidance profile will report heading, range, and slope as quickly as it can. If you find that this is too frequent - for instance if you want to land on a particularly large body, then you can change the reporting interval.
+
+1. Speak the command 'set Landing Guidance interval'. The profile responds with 'speak a number between one and nine.' The number referred to is the pause in seconds between reported calculations.
+1. Speak the interval you require, for example: 'five', followed by 'number complete'. The profile will respond with the message: 'The Landing Guidance interval is set to five seconds'.
