@@ -50,15 +50,25 @@ If you don't already have these applications installed, you can acquire them thr
 
 1. Close the EDDI application and restart VoiceAttack.
 
-### How to set up a waypoint command
+### How to define where you want to land
 
-Landing Guidance needs to know a number of things in order to help you land on a planet or moon.
+Landing Guidance needs to know a number of things, set up in VoiceAttack variables, in order to help you land on a planet or moon. Two scenarios are envisaged:
+
+* You want to land at a given location on a known body. Maybe it's the location where you plan to meet other players as part of an expedition, or it's a well-known place, like Dav's Hope that you want to go back to a number of times.
+* You want to make an ad-hoc landing at a given location on a body in your current system.
+
+To accommodate these scenarios, two methods are available for specifying where you want to land:
+
+* The first method involves setting up and storing in your VoiceAttack profile a 'waypoint' command which creates the appropriate variables. This command is available for repeated use.
+* The ad-hoc method allows you to speak the latitude and longitude of your chosen landing zone. There variables are used during the landing guidance and are cleared when you arrive at your destination.
 
 * The full name of the body on which you want to land.
 * The latitude and longitude on that body of the place you want to land.
 * The radius of the target body.
 
 The radius of the body is determined as you approach it and the means of finding it are discussed (TODO - link to radius determination). You provide Landing Guidance with the other pieces of information by creating and executing a VoiceAttack command. In Landing Guidance these are called Waypoint commands.
+
+### How to set up a waypoint command
 
 1. In VoiceAttack, edit the profile that contains Landing Guidance.
 1. Create a new command by clicking the New Command button or by duplicating an existing waypoint command. A sample waypoint command is supplied as part of the Landing Guidance profile.
