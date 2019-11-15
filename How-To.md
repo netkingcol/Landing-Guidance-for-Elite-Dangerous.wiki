@@ -106,6 +106,8 @@ You specify the longitude in the same way, remembering that longitude values fal
 
 ### How to use Landing Guidance
 
+This section describes how to use Landing Guidance in the scenario when you are using pre-defined waypoint commands. If you are using the ad-hoc approach and have specified a landing zone by speaking its latitude and longitude, begin at step 2.
+
 With a waypoint command created and having travelled to the system that contains the target body, you are ready to be guided to the location it defines. As delivered, Landing Guidance is initiated by pressing * on the numeric keypad (note you can change this by editing the 'Landing Guidance' command if it conflicts with an existing binding or if you don't have a numeric keypad). The following steps refer to this as the 'activation key'.
 
 1. Execute the waypoint command that specifies the landing zone. You can do this at any time, even while at some distance from the target body. 
