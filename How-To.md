@@ -17,6 +17,7 @@ If you don't already have these applications installed, you can acquire them thr
 [How to use Landing Guidance](#how-to-use-landing-guidance)\
 [How to stop Landing Guidance](#how-to-stop-landing-guidance)\
 [How to review the landing target](#how-to-review-the-landing-target)
+[How to change the Landing Guidance reporting interval](#how-to-change-the-landing-guidance-reporting-interval)
 
 ### How to install the Landing Guidance package
 
