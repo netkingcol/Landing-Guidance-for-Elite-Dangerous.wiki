@@ -13,6 +13,7 @@ If you don't already have these applications installed, you can acquire them thr
 [How to install the Landing Guidance package](#how-to-install-the-landing-guidance-package)\
 [How to define where you want to land](#how-to-define-where-you-want-to-land)\
 [How to set up a waypoint command](#how-to-set-up-a-waypoint-command)\
+[How to specify an ad-hoc landing location](#how-to-specify-an-ad-hoc-landing-location)\
 [How to use Landing Guidance](#how-to-use-landing-guidance)\
 [How to stop Landing Guidance](#how-to-stop-landing-guidance)\
 [How to review the landing target](#how-to-review-the-landing-target)
@@ -63,17 +64,20 @@ To accommodate these scenarios, two methods are available for specifying where y
 * The first method involves setting up and storing in your VoiceAttack profile a 'waypoint' command which creates the appropriate variables. This command is available for repeated use.
 * The ad-hoc method allows you to speak the latitude and longitude of your chosen landing zone. There variables are used during the landing guidance and are cleared when you arrive at your destination.
 
-* The full name of the body on which you want to land.
-* The latitude and longitude on that body of the place you want to land.
-* The radius of the target body.
-
-The radius of the body is determined as you approach it and the means of finding it are discussed (TODO - link to radius determination). You provide Landing Guidance with the other pieces of information by creating and executing a VoiceAttack command. In Landing Guidance these are called Waypoint commands.
+In both scenarios, the radius of the target body is needed to perform the landing guidance calculations; this is determined as you approach the body. The means of finding it are discussed (TODO - link to radius determination). 
 
 ### How to set up a waypoint command
 
+For the long-term storage of landing locations, you set up 'waypoint' commands each of which holds the following information:
+
+* The full name of the body on which you want to land.
+* The latitude and longitude on that body of the place you want to land.
+
+You set up a waypoint command by following these steps:
+
 1. In VoiceAttack, edit the profile that contains Landing Guidance.
 1. Create a new command by clicking the New Command button or by duplicating an existing waypoint command. A sample waypoint command is supplied as part of the Landing Guidance profile.
-1. Give the command a suitable name, one that you can easily recognise. One suggestion is to include the name of the target body in the command name.
+1. Give the command a suitable name - one that you can easily recognise. One suggestion is to include the name of the target body in the command name.
 1. Create the following statements, substituting your target body name for the example given here. Also put in your own target latitude and longitude values, which don't have to be integers; you can specify them to four decimal places if you wish, as seen in the HUD of your ship.
     ```
     Set Text [targetBodyName] to 'Flyue Hypae LD-S e4-9 a 1 a
@@ -86,6 +90,19 @@ The radius of the body is determined as you approach it and the means of finding
 1. Save the command by clicking OK.
 
 You can create as many waypoint commands as you like in advance of using them. A typical scenario might be you are joining an expedition and the places where you will meet other commanders have been scouted and published. You can set up all of these places in waypoint commands and use each one in turn when the time comes to land. By saving locations in waypoint commands you can return to a given place as many times as you like; just execute the waypoint command as you approach the target body.
+
+### How to specify an ad-hoc landing location
+
+In this scenario, you've decided to land at a given location on a body that you're approaching. To allow you to specify the landing co-ordinates, the Landing Guidance profile lets you 'speak' the position using the Latitude and Longitude commands. In fact the profile has a generalised number capture ability which is used in a number of ways. To capture a latitude, use the following steps:
+
+1. Say 'latitude'. The profile responds with, 'Tell me the latitude.'
+2. Say the first digit of the latitude, or 'minus' if the latitude is south of the equator. The digit, or minus sign, will be displayed in the VoiceAttack log, to show you that's it's been detected.
+3. Say the second and subsequent digits of the latitude slowly and carefully, allowing enough time for the profile to display the number as you construct it. Say 'point' to include a decimal point in your latitude (You can only specify one 'point' in a number; subsequent 'points' are ignored).
+4. When you have spoken all of the digits of the latitude, say 'number complete'.
+5. The profile checks that the latitude is in the range [-90..90]. If the spoken value is out of this range, a message is spoken and the number is ignored. You must speak a valid latitude to use Landing Guidance in this scenario.
+6. If the spoken latitude is valid, the profile will report the value that was captured.
+
+You specify the longitude in the same way, remembering that longitude values fall in the range [-180..180].
 
 ### How to use Landing Guidance
 
