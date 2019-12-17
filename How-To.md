@@ -94,7 +94,7 @@ You can create as many waypoint commands as you like in advance of using them. A
 
 ### How to specify an ad-hoc landing location
 
-In this scenario, you've decided to land at a given location on a body that you're approaching. To allow you to specify the landing co-ordinates, the Landing Guidance profile lets you 'speak' the position using the Latitude and Longitude commands. In fact the profile has a generalised number capture ability which is used in a number of ways. To capture a latitude, use the following steps:
+In this scenario, you've decided to land at a given location on a body that you're approaching. To allow you to specify the landing co-ordinates, the Landing Guidance profile lets you speak the position using the Latitude and Longitude commands. In fact the profile has a generalised number capture ability which is used in a number of ways. Clearly, to perform these actions your microphone must be enabled and VoiceAttack must be listening for your commands. To capture a latitude, use the following steps:
 
 1. Say 'latitude'. The profile responds with, 'Tell me the latitude.'
 2. Say the first digit of the latitude, or 'minus' if the latitude is south of the equator. The digit, or minus sign, will be displayed in the VoiceAttack log, to show you that's it's been detected.
